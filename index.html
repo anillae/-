@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Скупка б/у цифровой техники — смартфоны, ноутбуки, планшеты, игровые приставки. Быстрая оценка, честные цены, выезд на дом.">
+  <meta name="theme-color" content="#0a0f1a">
+  <title>TechBuy — скупка б/у цифровой техники</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="msapplication-TileColor" content="#0a0f1a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="TechBuy — на главную">
+        <span class="logo__icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="url(#g)"/><path d="M10 20V12h4.5c2.2 0 3.5 1.2 3.5 3s-1.3 3-3.5 3H10zm3-2.5h1.4c.9 0 1.4-.4 1.4-1s-.5-1-1.4-1H13v2zm7 2.5v-8h3l2.5 4 2.5-4h3v8h-2.8v-4.8l-2.2 3.4h-1.5l-2.2-3.4V20H20z" fill="#fff"/><defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </span>
+        <span class="logo__text">TechBuy</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#services">Что покупаем</a></li>
+          <li><a href="#how">Как это работает</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#estimate" class="btn btn--primary header__cta" aria-label="Оценить технику">
+          <span class="header__cta-text header__cta-text--full">Оценить технику</span>
+          <span class="header__cta-text header__cta-text--short" aria-hidden="true">Оценка</span>
+        </a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__badge">Работаем с 2018 года · 12 000+ сделок</p>
+          <h1 class="hero__title">Скупка б/у цифровой техники <span>по честной цене</span></h1>
+          <p class="hero__desc">Продайте смартфон, ноутбук, планшет или консоль за 15 минут. Бесплатная оценка онлайн, выезд специалиста или приём в пункте — как вам удобнее.</p>
+          <div class="hero__actions">
+            <a href="#estimate" class="btn btn--primary btn--lg">Получить оценку</a>
+            <a href="tel:+78001234567" class="btn btn--ghost btn--lg">8 (800) 123-45-67</a>
+          </div>
+          <ul class="hero__stats" aria-label="Ключевые показатели">
+            <li><strong>15 мин</strong><span>средняя сделка</span></li>
+            <li><strong>98%</strong><span>довольных клиентов</span></li>
+            <li><strong>0 ₽</strong><span>комиссия за оценку</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card hero__card--1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18.01"/></svg>
+            <span>Смартфоны</span>
+          </div>
+          <div class="hero__card hero__card--2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+            <span>Ноутбуки</span>
+          </div>
+          <div class="hero__card hero__card--3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 12h4l2-6 2 12 2-6h4"/></svg>
+            <span>Консоли</span>
+          </div>
+          <div class="hero__glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Каталог</span>
+          <h2 class="section__title">Что мы покупаем</h2>
+          <p class="section__desc">Принимаем технику в любом состоянии — от идеальной до требующей ремонта. Чем лучше состояние, тем выше цена.</p>
+        </header>
+        <div class="cards cards--grid">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">📱</div>
+            <h3 class="card__title">Смартфоны и планшеты</h3>
+            <p class="card__text">iPhone, Samsung, Xiaomi, iPad и другие. С блокировкой или без — оценим индивидуально.</p>
+            <ul class="card__tags">
+              <li>Apple</li><li>Android</li><li>iPad</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">💻</div>
+            <h3 class="card__title">Ноутбуки и ПК</h3>
+            <p class="card__text">MacBook, игровые ноутбуки, ультрабуки, моноблоки и стационарные компьютеры.</p>
+            <ul class="card__tags">
+              <li>Mac</li><li>Windows</li><li>Игровые</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🎮</div>
+            <h3 class="card__title">Игровые приставки</h3>
+            <p class="card__text">PlayStation, Xbox, Nintendo Switch, VR-шлемы и аксессуары.</p>
+            <ul class="card__tags">
+              <li>PS5</li><li>Xbox</li><li>Switch</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">📷</div>
+            <h3 class="card__title">Фото и видео</h3>
+            <p class="card__text">Зеркальные и беззеркальные камеры, объективы, экшн-камеры GoPro.</p>
+            <ul class="card__tags">
+              <li>Canon</li><li>Sony</li><li>GoPro</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">⌚</div>
+            <h3 class="card__title">Умные часы</h3>
+            <p class="card__text">Apple Watch, Samsung Galaxy Watch, Garmin, Fitbit и другие носимые устройства.</p>
+            <ul class="card__tags">
+              <li>Apple Watch</li><li>Garmin</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🎧</div>
+            <h3 class="card__title">Аудиотехника</h3>
+            <p class="card__text">Наушники, колонки, саундбары, микрофоны для стриминга и подкастов.</p>
+            <ul class="card__tags">
+              <li>AirPods</li><li>Sony</li><li>Bose</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Процесс</span>
+          <h2 class="section__title">Как это работает</h2>
+          <p class="section__desc">Четыре простых шага от заявки до денег на карте.</p>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3 class="step__title">Оставьте заявку</h3>
+            <p class="step__text">Заполните форму на сайте или позвоните. Укажите модель, состояние и комплектацию.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3 class="step__title">Получите оценку</h3>
+            <p class="step__text">Менеджер перезвонит в течение 10 минут с предварительной ценой. Оценка бесплатна.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3 class="step__title">Передайте технику</h3>
+            <p class="step__text">Привезите в пункт, вызовите курьера или встретьтесь с оценщиком — бесплатно в пределах города.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">04</span>
+            <h3 class="step__title">Получите деньги</h3>
+            <p class="step__text">Наличные или перевод на карту сразу после проверки устройства специалистом.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="advantages">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Почему мы</span>
+          <h2 class="section__title">Преимущества TechBuy</h2>
+        </header>
+        <div class="advantages">
+          <div class="advantage">
+            <div class="advantage__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Безопасная сделка</h3>
+            <p>Договор купли-продажи, проверка IMEI, сброс данных под вашим контролем.</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Быстро</h3>
+            <p>Оценка за 10 минут, оформление и выплата — в день обращения.</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Честные цены</h3>
+            <p>Ориентируемся на рынок Avito и ресейл-площадок. Без скрытых комиссий.</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Удобная география</h3>
+            <p>5 пунктов приёма в городе, бесплатный выезд в радиусе 30 км.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--estimate" id="estimate">
+      <div class="container estimate__grid">
+        <div class="estimate__info">
+          <span class="section__label">Онлайн-оценка</span>
+          <h2 class="section__title">Узнайте стоимость за 2 минуты</h2>
+          <p>Заполните форму — менеджер получит заявку, перезвонит с предварительной оценкой и пригласит в офис. Это ни к чему не обязывает.</p>
+          <ul class="estimate__list">
+            <li>Менеджер перезвонит в течение 10 минут</li>
+            <li>Конфиденциальность данных</li>
+            <li>Возможность торга на месте</li>
+          </ul>
+        </div>
+        <form class="form" id="estimate-form" novalidate>
+          <div class="form__group">
+            <label for="device-type">Тип устройства</label>
+            <select id="device-type" name="deviceType" required>
+              <option value="">Выберите категорию</option>
+              <option value="phone">Смартфон</option>
+              <option value="tablet">Планшет</option>
+              <option value="laptop">Ноутбук / ПК</option>
+              <option value="console">Игровая приставка</option>
+              <option value="camera">Фото / видео</option>
+              <option value="watch">Умные часы</option>
+              <option value="audio">Аудиотехника</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="model">Модель</label>
+            <input type="text" id="model" name="model" placeholder="Например: iPhone 14 Pro 256GB" required autocomplete="off">
+          </div>
+          <div class="form__group">
+            <label for="condition">Состояние</label>
+            <select id="condition" name="condition" required>
+              <option value="">Оцените состояние</option>
+              <option value="excellent">Отличное — как новый</option>
+              <option value="good">Хорошее — мелкие следы</option>
+              <option value="fair">Удовлетворительное — царапины</option>
+              <option value="poor">Требует ремонта</option>
+            </select>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Иван" required autocomplete="name">
+            </div>
+            <div class="form__group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00" required autocomplete="tel">
+            </div>
+          </div>
+          <div class="form__group form__group--checkbox">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">Согласен на обработку персональных данных</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full">Отправить заявку</button>
+          <p class="form__note" role="status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">FAQ</span>
+          <h2 class="section__title">Частые вопросы</h2>
+        </header>
+        <div class="faq" id="faq-list">
+          <details class="faq__item">
+            <summary>Нужны ли документы на технику?</summary>
+            <p>Желательно иметь чек или гарантийный талон — это может повысить цену. Для смартфонов проверяем IMEI. Техника сомнительного происхождения не принимается.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Что делать с личными данными?</summary>
+            <p>Рекомендуем сделать резервную копию и выполнить сброс до передачи. Наш специалист поможет проверить полное удаление данных на месте.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Можно ли продать нерабочую технику?</summary>
+            <p>Да, принимаем устройства на запчасти или под восстановление. Стоимость рассчитывается индивидуально после диагностики.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Как происходит оплата?</summary>
+            <p>Наличные в пункте, перевод на карту СБП или банковский счёт — на выбор. Выплата сразу после согласования финальной цены.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Работаете ли вы в других городах?</summary>
+            <p>Основные пункты — в Москве и области. Для других регионов доступна оценка по фото и отправка через партнёрскую доставку.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Контакты</span>
+          <h2 class="section__title">Свяжитесь с нами</h2>
+        </header>
+        <div class="contacts">
+          <div class="contacts__card">
+            <h3>Телефон</h3>
+            <a href="tel:+78001234567">8 (800) 123-45-67</a>
+            <p>Бесплатно по России · Пн–Вс 9:00–21:00</p>
+          </div>
+          <div class="contacts__card">
+            <h3>Мессенджеры</h3>
+            <div class="contacts__links">
+              <a href="#" class="contacts__link">Telegram</a>
+              <a href="#" class="contacts__link">WhatsApp</a>
+            </div>
+            <p>Ответим в течение 5 минут</p>
+          </div>
+          <div class="contacts__card">
+            <h3>Адрес</h3>
+            <address>г. Москва, ул. Примерная, 15<br>Пн–Вс 10:00–20:00</address>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальное окно: успешная заявка -->
+  <div class="modal" id="success-modal" hidden aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+      <div class="modal__icon" aria-hidden="true">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h2 class="modal__title" id="modal-title">Заявка отправлена</h2>
+      <p class="modal__text">Ваша заявка успешно создана и отправлена на рассмотрение менеджера. В течение часа он с вами свяжется.</p>
+      <button type="button" class="btn btn--primary btn--lg btn--full" data-modal-close>Отлично</button>
+    </div>
+  </div>
+
+  <!-- Чат поддержки -->
+  <div class="support-chat" id="support-chat">
+    <div class="support-chat__panel" id="chat-panel" hidden>
+      <header class="support-chat__header">
+        <div class="support-chat__header-info">
+          <span class="support-chat__status" aria-hidden="true"></span>
+          <div>
+            <strong>Поддержка TechBuy</strong>
+            <span>Обычно отвечаем за 2 мин</span>
+          </div>
+        </div>
+        <button type="button" class="support-chat__close" id="chat-close" aria-label="Закрыть чат">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </header>
+      <div class="support-chat__messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <div class="chat-msg chat-msg--bot">
+          <p>Здравствуйте! Я помогу с оценкой техники, адресом офиса и условиями скупки. Напишите вопрос или выберите тему ниже.</p>
+        </div>
+      </div>
+      <div class="support-chat__quick" id="chat-quick">
+        <button type="button" data-chat-quick="estimate">Оценка техники</button>
+        <button type="button" data-chat-quick="address">Адрес офиса</button>
+        <button type="button" data-chat-quick="hours">Время работы</button>
+      </div>
+      <form class="support-chat__form" id="chat-form">
+        <label class="visually-hidden" for="chat-input">Сообщение в поддержку</label>
+        <input type="text" id="chat-input" placeholder="Введите сообщение…" autocomplete="off" maxlength="500">
+        <button type="submit" class="support-chat__send" aria-label="Отправить">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+    </div>
+    <button type="button" class="support-chat__toggle" id="chat-toggle" aria-expanded="false" aria-controls="chat-panel" aria-label="Открыть чат поддержки">
+      <svg class="support-chat__icon-open" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <svg class="support-chat__icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--footer">
+          <span class="logo__text">TechBuy</span>
+        </a>
+        <p>Скупка б/у цифровой техники. Честно, быстро, удобно.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Дополнительная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#how">Как работает</a>
+        <a href="#estimate">Оценка</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 TechBuy. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
